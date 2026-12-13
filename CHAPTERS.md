@@ -1,0 +1,15 @@
+# Chapter index
+
+- [Text Compression: start here](start.md)
+- [1. The case for compressing text](chapters/01.md)
+- [2. Quantifying what a model knows](chapters/02.md)
+- [3. Learning a predictor while coding](chapters/03.md)
+- [4. What makes language predictable?](chapters/04.md)
+- [5. Turning a predictive distribution into a bitstream](chapters/05.md)
+- [6. Making predictions from context](chapters/06.md)
+- [7. Predicting with state machines](chapters/07.md)
+- [8. Reusing phrases instead of individual symbols](chapters/08.md)
+- [9. Comparing compression systems](chapters/09.md)
+- [10. Prediction beyond archives](chapters/10.md)
+- [A. Integer codes that spend fewer bits on small values](chapters/a.md)
+- [B. Build evidence with a diverse compression corpus](chapters/b.md)
